@@ -20,3 +20,4 @@ bld/
 
 # PublishArtifact
 Pickup/
+/ReFactor/CodeToRefactor_orig.cs
